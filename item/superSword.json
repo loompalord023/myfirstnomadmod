@@ -1,0 +1,9 @@
+{
+  "id": "SuperSword",
+  "type": "Weapon",
+  "baseItem": "ShortSword",
+  "damage": 50,
+  "mass": 0.5,
+  "penetrationDepth": 1.5,
+  "allowImbue": true
+}
